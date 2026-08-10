@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=., initial-scale=1.0">
+    <title>Html tag Definition</title>
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(320px,1fr));
+    gap: 20px;
+}
+
+.tag{
+    padding: 20px;
+    border-radius: 20px;
+    color: white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.tag:hover{
+    transform: translateY(-8px);
+}
+
+/* Individual Card Colors */
+.tag-2{
+    background: linear-gradient(135deg,#ff6b6b,#ee5253);
+}
+
+.tag-3{
+    background: linear-gradient(135deg,#48dbfb,#0abde3);
+}
+
+.tag-4{
+    background: linear-gradient(135deg,#1dd1a1,#10ac84);
+}
+
+.tag-5{
+    background: linear-gradient(135deg,#feca57,#ff9f43);
+}
+
+.tag-6{
+    background: linear-gradient(135deg,#a55eea,#8854d0);
+}
+
+.tag-7{
+    background: linear-gradient(135deg,#ff9ff3,#f368e0);
+}
+
+.tag-8{
+    background: linear-gradient(135deg,#54a0ff,#2e86de);
+}
+
+.tag h1{
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+.tag p,
+.tag li{
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.tag img{
+    width: 100%;
+    border-radius: 12px;
+    margin-top: 10px;
+}
+
+.tag a{
+    display: inline-block;
+    margin-top: 10px;
+    color: white;
+    background: rgba(255,255,255,0.2);
+    padding: 8px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.tag button{
+    margin-top: 10px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: white;
+    color: #333;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Mobile */
+@media(max-width:768px){
+    .tag h1{
+        font-size: 22px;
+    }
+
+    .tag p,
+    .tag li{
+        font-size: 14px;
+    }
+}
+       
+      
+     
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Paragraph Tag -->
+         <div class="tag-1 tag">
+             <h1>1.Paragraph</h1>
+        <p>The &lt;P&gt;tag is used to group related sentences and display them as a paragraph. Browsers automatically add space before and after each paragraph.</p>
+        
+         </div>
+       
+        <!-- Main tag -->
+         <div class="tag-2 tag">
+             <h1>2.Main</h1>
+        <p>
+            <ol>
+                <li>The &lt;main&gt; tag is a semantic HTML element that represents the main content of a web page.</li>
+                <li>The &lt;main&gt; tag is used to contain the primary and unique content of a webpage. It excludes repeated content such as headers, navigation menus, sidebars, and footers.</li>
+
+            </ol>
+        </p>
+        
+         </div>
+       
+        <!-- Image Tag -->
+         <div class="tag-3 tag">
+                    <h1>3.Image </h1>
+        <p>The &lt;img&gt; tag is used to embed and display images on a web page. It is a self-closing tag and commonly uses the src attribute to specify the image location and the alt attribute to provide alternative text for accessibility.</p>
+        <img src="https://picsum.photos/400/300" style="width: 100%;" alt="Random Image">
+
+
+         </div>
+
+        <!-- Anchor Tag -->
+         <div class="tag-4 tag">
+              <h1>4.Anchor Tag (a)</h1>
+         <p>The &lt;a&gt;(Anchor) tag is an HTML element used to create hyperlinks that connect one webpage, document, file, email address, or section of a webpage to another location."</p>
+        
+        <a href="https://www.youtube.com">Youtube</a>
+         
+
+         </div>
+       
+        <!-- Button Tag -->
+         <div class="tag-5 tag">
+             <h1>5.Button</h1>
+         <p>The &lt;button&gt;tag is used to create a clickable button in HTML. It can be used to submit forms, reset forms, or perform actions using JavaScript.</p>
+         <button style="padding: 5px  10px;background-color: blue;color: white;border: none;outline: none; border-radius: 5px;">Click</button>
+        
+
+         </div>
+        
+         <!-- Details and Summary  -->
+          <div class="tag-6 tag">
+  <h1>6.Details and Summary</h1>
+          <details>
+            <summary>Epcot Center</summary>
+            <p>Epcot is a theme park at Walt Disney World Resort featuring exciting attractions, international pavilions, award-winning fireworks and seasonal special events.</p>
+        </details>
+          </div>
+        
+
+        <!-- Title Tag -->
+         <div class="tag-7 tag">
+                     <h1>7.Title</h1>
+        <p>The &lt;title&gt; tag is used to define the title of a web page. It is placed inside the <head> section of an HTML document.</p>
+
+
+         </div>
+
+        <!-- Break Tag -->
+         <div class="tag-8 tag">
+     <h1>8.Break Tag <code>&lt;br&gt;</code></h1>
+         <p>The &lt;br&gt; (Break) tag is used to insert a single line break in HTML. It moves the content to the next line without starting a new paragraph.</p>
+        <div>
+            <span>Mohanraj</span><br>
+            <span>MCA</span>
+
+        </div>
+        
+         </div>
+    
+<!-- Horizondal Rule -->
+ <div class="tag-9 tag">
+     <h1>9.Hr Tag ( Horizondal Rule )</h1>
+ <p>The &lt;&gt; (Horizontal Rule) tag is used to create a horizontal line on a webpage. It is commonly used to separate content or sections.</p>
+ 
+
+ </div>
+
+
+ <!-- Table  -->
+  <div class="tag-10 tag">
+      <h1>10.&lt;Table&gt; tag</h1>
+  <p>The &lt;table&gt; tag is used to create a table in HTML for organizing data into rows and columns.</p>
+  <table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Course</th>
+        <th>Year</th>
+    </tr>
+    <tr>
+       <td>Mohanraj</td>
+       <td>MCA Mern Stack Dev</td>
+       <td>2026</td>
+    </tr>
+  </table>
+
+  
+</div>
+
+<!--Heading Tag-->
+<div class="tag-11 tag">
+    <h1>11.Heading Tag (h1 to h6)</h1>
+    <p>The Heading tags (&lt;h1&gt; to &lt;h6&gt;) are used to define headings and subheadings in an HTML document. They help organize content and improve readability.</p>
+    <h1>html-1</h1>
+    <h2>html-2</h2>
+    <h3>html-3</h3>
+    <h4>html-4</h4>
+    <h5>html-5</h5>
+    <h6>html-6</h6>
+    
+   
+</div>
+<!--Span Tag-->
+<div class="tag-12 tag">
+    <h1>12.Span Tag</h1>
+<p>The &lt;span&gt; tag is an inline HTML element used to group or style a small portion of text or other inline elements without creating a new line.</p>
+<span>Welcome to mca course</span>
+
+
+</div>
+
+<!--NoScript-->
+<div class="tag-12 tag">
+    <h1>12.NoScript</h1>
+    <p>The &lt;noscript&gt;tag is used to display alternative content when a user's browser does not support JavaScript or when JavaScript is disabled.</p>
+    <noscript>Please Enable Javascript</noscript>
+
+</div>
+
+
+
+
+
+
+
+
+
+        
+    </div>
+</body>
+</html>
